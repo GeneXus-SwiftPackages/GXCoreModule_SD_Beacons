@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_SD_BeaconsWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_SD_BeaconsWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_SD_Beacons",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Beacons-5.0.0.xcframework.zip",
-			checksum: "70018ed67fdfff42516d180223fc76e3ec72125b8f7dbeb3f7aadc5750bce594"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Beacons-5.0.4.xcframework.zip",
+			checksum: "68df72b46c36a24d797eb5a635c5511933d4c1cb59ce61b729484b6a2cc993fd"
 		)
 	]
 )
